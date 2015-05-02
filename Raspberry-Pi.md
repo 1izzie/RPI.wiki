@@ -1,4 +1,4 @@
-To use wifi tethering:
+**TO USE WIFI TETHERING:**
 
 On host machine:
 System->Network->Wired->Options->IPv4->Shared to other computers->Save
