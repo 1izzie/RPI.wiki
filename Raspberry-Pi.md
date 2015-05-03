@@ -15,7 +15,8 @@ ssh username@10.42.0.28 (ex.)
 open terminal
 type:
 vncserver
-Once the server starts, connect to it from the hostmachine
+Once the server starts, connect to it from the hostmachine  
+
 ***NEED TO DO***
 MAKE VNCSERVER AUTOSTART ON PI STARTUP
 
