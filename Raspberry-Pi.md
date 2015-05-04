@@ -17,7 +17,20 @@ type:
 vncserver
 Once the server starts, connect to it from the hostmachine  
 
-***NEED TO DO***
-MAKE VNCSERVER AUTOSTART ON PI STARTUP
+**TO MAKE VNCSERVER AUTOSTART ON PI STARTUP**
+FROM TERMINAL IN RPI:
+cd /home/pi
+cd .config
+mkdir autostart
+cd autostart
+vi tightvnc.desktop
 
+add the following text to the file:
+[Desktop Entry]
+Type=Application
+Name=TightVNC
+Exec=vncserver :1
+StartupNotify=false
+
+GET RID OF THIS ERROR ON REBOOT  
 
