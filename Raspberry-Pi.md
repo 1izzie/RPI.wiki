@@ -11,7 +11,7 @@ Ping the IP address that is not the host machine's to ensure it is connected
 ssh into the pi:
 ssh username@10.42.0.28 (ex.)
 
-**On Raspberry Pi:**
+**On Raspberry Pi:**  
 open terminal
 type:
 vncserver
