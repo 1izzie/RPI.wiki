@@ -32,5 +32,14 @@ Name=TightVNC
 Exec=vncserver :1
 StartupNotify=false
 
-GET RID OF THIS ERROR ON REBOOT  
+**GET RID OF GD.BUS ERROR ON REBOOT**  
+open terminal  
+
+
+    Open LXTerminal.
+    Type lxsession-edit to open Desktop Session Settings dialog box.
+    Uncheck LXPolKit.
+    Click OK.
+    Reboot.
+
 
